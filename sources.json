@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-04",
+  "sources": {
+    "picacg": {
+      "apiHosts": [
+        "https://picaapi.picacomic.com"
+      ]
+    },
+    "jm": {
+      "apiHosts": [
+        "https://www.cdntwice.org",
+        "https://www.cdnsha.org",
+        "https://www.cdnaspa.cc",
+        "https://www.cdnntr.cc"
+      ],
+      "imageHosts": [
+        "https://cdn-msp.jmapiproxy3.cc",
+        "https://cdn-msp2.jmapiproxy3.cc",
+        "https://cdn-msp.jmapiproxy1.cc",
+        "https://cdn-msp.jmapiproxy2.cc"
+      ]
+    },
+    "nhentai": {
+      "apiHosts": [
+        "https://nhentai.net"
+      ],
+      "imageHosts": [
+        "https://i1.nhentai.net",
+        "https://i2.nhentai.net",
+        "https://i3.nhentai.net",
+        "https://i4.nhentai.net"
+      ],
+      "headers": {
+        "Referer": "https://nhentai.net/"
+      }
+    },
+    "ehentai": {
+      "apiHosts": [
+        "https://e-hentai.org"
+      ]
+    },
+    "hitomi": {
+      "apiHosts": [
+        "gold-usergeneratedcontent.net"
+      ],
+      "headers": {
+        "Referer": "https://hitomi.la/"
+      }
+    }
+  }
+}
