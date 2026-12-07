@@ -1,7 +1,7 @@
 {
-  "version": 1,
+  "version": 2,
   "updatedAt": "2026-12-07",
-  "note": "DLsite censored/renamed tag overrides and Chinese aliases",
+  "note": "DLsite censored/renamed tag overrides and Chinese/English aliases",
   "tags": [
     {
       "jp": "ざぁ～こ",
@@ -120,7 +120,7 @@
       ]
     },
     {
-      "jp": "ラブラブ/あまあま",
+      "jp": "ラブラブ",
       "cn": "甜甜恋爱/狗粮",
       "aliases": [
         "甜",
@@ -129,13 +129,14 @@
       ]
     },
     {
-      "jp": "巨乳/爆乳",
+      "jp": "巨乳",
       "cn": "巨乳/爆乳",
       "aliases": [
         "巨乳",
         "爆乳",
         "大奶",
-        "丰满"
+        "丰满",
+        "big breasts"
       ]
     },
     {
@@ -180,6 +181,17 @@
       ]
     },
     {
+      "jp": "尻",
+      "cn": "美臀/巨臀",
+      "aliases": [
+        "美臀",
+        "巨臀",
+        "大屁股",
+        "butt",
+        "big ass"
+      ]
+    },
+    {
       "jp": "中文",
       "cn": "官方中文版",
       "aliases": [
@@ -187,7 +199,8 @@
         "中文版",
         "汉化",
         "简中",
-        "繁中"
+        "繁中",
+        "chinese"
       ]
     }
   ]
