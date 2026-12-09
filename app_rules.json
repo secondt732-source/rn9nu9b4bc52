@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-10",
+  "taste": {
+    "downloadWeight": 3.0,
+    "favoriteWeight": 2.5,
+    "recent90dMult": 1.5,
+    "completedHistoryWeight": 1.2,
+    "quickExitPenalty": -0.6,
+    "targetBatchSize": 50,
+    "dedupMode": "demote",
+    "dedupMinTitleLen": 6,
+    "dedupDemotePenalty": 6.0,
+    "extraStopTags": []
+  },
+  "network": {
+    "imageHostConcurrency": 4,
+    "idleTimeoutSec": 12,
+    "gracefulCloseCooldownSec": 5,
+    "handshakeRetryDelaysMs": [
+      1000,
+      2200
+    ]
+  },
+  "parser": {
+    "extraChineseMarkers": [],
+    "extraNonChineseExclusions": []
+  },
+  "explore": {
+    "longComicMinPages": 24,
+    "exploreMinRating": 4.2
+  }
+}
