@@ -1,6 +1,5 @@
 {
-  "version": 1,
-  "updated_at": "2026-12-10",
+  "version": 2,
   "taste": {
     "downloadWeight": 3.0,
     "favoriteWeight": 2.5,
@@ -11,15 +10,19 @@
     "dedupMode": "demote",
     "dedupMinTitleLen": 6,
     "dedupDemotePenalty": 6.0,
+    "followedArtistWeightMult": 0.25,
+    "tasteMaxAgeDays": 30,
     "extraStopTags": []
   },
   "network": {
     "imageHostConcurrency": 4,
+    "coldHostConcurrency": 2,
     "idleTimeoutSec": 12,
     "gracefulCloseCooldownSec": 5,
     "handshakeRetryDelaysMs": [
-      1000,
-      2200
+      800,
+      1800,
+      3200
     ]
   },
   "parser": {
